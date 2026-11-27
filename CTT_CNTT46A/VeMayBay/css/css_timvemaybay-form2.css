@@ -1,0 +1,203 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start; /* Thay đổi để nội dung nằm ở trên */
+    min-height: 100vh;
+    margin: 0;
+    padding: 20px; /* Thêm padding tổng thể */
+    box-sizing: border-box;
+    background-image: url('https://cdn.thuvienphapluat.vn/uploads/tintuc/2025/05/12/su-co-may-bay.jpg');
+    background-size: cover;
+    background-position: center center;
+    background-repeat: no-repeat; 
+    background-attachment: fixed;
+}
+
+@keyframes slideDown {
+0% {
+    transform: translateY(-100px);
+    opacity: 0;
+}
+100% {
+    transform: translateY(0);
+    opacity: 1;
+    }
+}
+
+.results-container {
+    background-color: #fff;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    width: 100%;
+    max-width: 800px; /* Chiều rộng tối đa cho container kết quả */
+    box-sizing: border-box;
+
+    animation: slideDown 0.8s ease forwards; 
+}
+
+h2 {
+    text-align: center;
+    color: #333;
+    margin-bottom: 25px;
+    font-size: 2em;
+}
+
+.search-info {
+    background-color: #e9f7ef;
+    border: 1px solid #d4edda;
+    color: #155724;
+    padding: 15px;
+    margin-bottom: 20px;
+    border-radius: 8px;
+    text-align: center;
+    font-size: 1.1em;
+}
+
+.flight-list {
+    margin-top: 20px;
+}
+
+.flight-card {
+    background-color: #ffffff;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    margin-bottom: 15px;
+    padding: 20px;
+    display: flex;
+    flex-direction: column; /* các phần tử nằm dọc */
+    gap: 15px; /* khoảng cách giữa các phần tử */
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+}
+
+.flight-card-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid #eee;
+    padding-bottom: 10px;
+}
+
+.flight-card-header .airline-info {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.flight-card-header .airline-info img {
+    width: 40px; /* kích thước logo hãng bay */
+    height: 40px;
+    object-fit: contain;
+}
+
+.flight-card-header .airline-info span {
+    font-weight: bold;
+    font-size: 1.2em;
+    color: #007bff;
+}
+
+.flight-card-header .flight-number {
+    font-size: 0.9em;
+    color: #666;
+}
+
+.flight-card-details {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    text-align: center;
+    flex-wrap: wrap; /* Cho phép xuống dòng trên màn hình nhỏ */
+}
+
+.flight-detail-item {
+    flex: 1; /* Cho phép item co giãn */
+    min-width: 150px; /* Giữ kích thước tối thiểu */
+    padding: 5px;
+}
+
+.flight-detail-item .time {
+    font-size: 1.8em;
+    font-weight: bold;
+    color: #333;
+}
+
+.flight-detail-item .location {
+    font-size: 1em;
+    color: #555;
+}
+
+.flight-detail-item .duration {
+    font-size: 0.9em;
+    color: #888;
+    margin-top: 5px;
+}
+
+.flight-card-footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-top: 10px;
+    border-top: 1px solid #eee;
+    margin-top: 15px;
+}
+
+.flight-card-footer .price {
+    font-size: 1.6em;
+    font-weight: bold;
+    color: #dc3545; /* Màu đỏ cho giá */
+}
+
+.flight-card-footer .book-button {
+    background-color: #28a745; /* Màu xanh lá cây cho nút đặt vé */
+    color: white;
+    padding: 12px 25px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 1.1em;
+    text-decoration: none; /* Nếu dùng thẻ <a> */
+    transition: background-color 0.3s ease;
+}
+
+.flight-card-footer .book-button:hover {
+    background-color: #218838;
+}
+
+.no-flights {
+    text-align: center;
+    color: #666;
+    font-size: 1.2em;
+    padding: 30px;
+    border: 1px dashed #ccc;
+    border-radius: 8px;
+    background-color: #f9f9f9;
+}
+
+.back-button {
+    display: block;
+    width: fit-content;
+    margin: 20px auto 0;
+    padding: 10px 20px;
+    background-color: #007bff;
+    color: white;
+    text-decoration: none;
+    border-radius: 5px;
+    text-align: center;
+    transition: background-color 0.3s ease;
+}
+
+.back-button:hover {
+    background-color: #0056b3;
+}
+
+
+
+
+
+
+
+
+
+

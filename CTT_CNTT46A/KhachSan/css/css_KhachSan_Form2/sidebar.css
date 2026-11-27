@@ -1,0 +1,27 @@
+.sidebar {
+  width: 180px;
+  background: #fff;
+  padding: 20px;
+  box-shadow: 2px 0 6px rgba(0, 0, 0, 0.1);
+  height: 100%;
+  overflow-y: scroll;
+  overflow-x: hidden;
+}
+
+.sidebar h2 {
+  font-size: 18px;
+  margin-bottom: 10px;
+}
+
+.sidebar label {
+  display: block;
+  margin: 10px 0 5px;
+}
+
+.sidebar input,
+.sidebar select {
+  width: 100%;
+  padding: 6px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+}

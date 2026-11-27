@@ -1,0 +1,224 @@
+body{
+  height: 100vh;
+  background-image: url('https://cdn.thuvienphapluat.vn/uploads/tintuc/2025/05/12/su-co-may-bay.jpg');
+  background-size: cover;
+}
+
+@keyframes slideDown {
+    0% {
+        transform: translateY(-100px);
+        opacity: 0;
+        }
+    100% {
+        transform: translateY(0);
+        opacity: 1;
+        }
+}
+
+#form-container {
+  width: 100%;
+  margin-top: 80px;
+  padding: 50px 0;
+  opacity: 0.8;
+  animation: slideDown 0.8s ease forwards;
+}
+
+form {
+  width: 60%;
+  margin: auto;
+  padding: 30px 50px;
+  border-radius: 5px;
+  box-shadow: 0 0 20px #dfdfdf;
+  background-color: #fff;
+  opacity: 0.8;
+}
+
+h2 {
+  color: #007bff;
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.form-group {
+  margin-bottom: 20px;
+}
+
+.input-icon {
+  position: relative;
+}
+
+.input-icon i.bx {
+  position: absolute;
+  left: 10px;
+  top: 50%;
+  transform: translateY(-50%);
+  color: #6d6d6d;
+}
+
+.input-icon input {
+  width: 100%;
+  height: 35px;
+  padding-left: 35px;
+  background-color: #ececec;
+  border: none;
+  border-radius: 5px;
+  font-size: 16px;
+  outline: none;
+  transition: background-color 0.3s;
+}
+
+.input-icon input:hover {
+  background-color: #d6d6d6;
+}
+
+.form-submit {
+  text-align: center;
+  margin-top: 30px;
+}
+
+.form-submit button {
+  padding: 10px 30px;
+  font-size: 16px;
+  background-color: #007bff;
+  color: #fff;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+.form-submit button:hover {
+  background-color: #0056b3;
+}
+
+.suggestions-box {
+  position: absolute;
+  background-color: #fff;
+  border: 1px solid #ccc;
+  width: 100%;
+  z-index: 100;
+  max-height: 150px;
+  overflow-y: auto;
+  display: none;
+  border-radius: 5px;
+  box-shadow: 0 0 10px #ddd;
+}
+
+.suggestions-box div {
+  padding: 8px 10px;
+  cursor: pointer;
+}
+
+.suggestions-box div:hover {
+  background-color: #f0f0f0;
+}
+
+.input-icon {
+  position: relative;
+}
+
+
+.passenger-dropdown {
+  display: none;
+  position: absolute;
+  background: white;
+  box-shadow: 0 0 10px rgba(0,0,0,0.2);
+  padding: 15px;
+  border-radius: 5px;
+  width: 100%;
+  top: 45px;
+  z-index: 200;
+}
+
+.passenger-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+  padding: 8px 0;
+}
+
+.passenger-row span {
+  flex: 1;
+}
+
+.passenger-row button,
+.passenger-row .count {
+  width: 35px;
+  height: 35px;
+  font-size: 18px;
+  font-weight: bold;
+  text-align: center;
+  border: 1px solid #ccc;
+  background-color: #f9f9f9;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.passenger-row .count {
+  line-height: 35px;
+  background-color: white;
+  border: none;
+  pointer-events: none;
+}
+
+.btnDiaDiem {
+  display: block;
+  width: 100%;
+  padding: 8px;
+  text-align: left;
+  border: none;
+  background: #f1f1f1;
+  border-bottom: 1px solid #ccc;
+  cursor: pointer;
+}
+.btnDiaDiem:hover {
+  background-color: #ddd;
+}
+.btnDiaDiem.selected {
+  background-color: #cce5ff;
+}
+
+#diaDiemCon {
+  position: absolute;
+  width: 100%;
+  max-height: 200px;
+  overflow-y: auto;
+  background-color: #f9f9f9;
+  box-shadow: 0 0 15px #c4c4c0;
+  border-radius: 5px;
+  z-index: 1000;
+  height: 0;
+  transition: height 0.2s, opacity 0.2s;
+  opacity: 0;
+  pointer-events: none;
+}
+
+#diaDiemCon.open {
+  height: 200px;
+  opacity: 1;
+  pointer-events: auto;
+  padding: 10px 5px;
+}
+
+#diaDiemCon button {
+  display: block;
+  width: 100%;
+  text-align: left;
+  color: #6d6d6d;
+  padding: 5px;
+  background-color: #f9f9f9;
+  font-size: 19px;
+  border: none;
+  cursor: pointer;
+  transition: color 0.2s;
+}
+
+#diaDiemCon button:hover {
+  color: #000;
+}
+
+#diaDiemCon button.selected {
+  background-color: #e0e0e0;
+}
+

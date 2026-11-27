@@ -1,0 +1,280 @@
+#container {
+  width: 100%;
+  margin-top: 80px;
+  padding: 50px 0;
+}
+
+form {
+  width: 60%;
+  margin: auto;
+  padding: 30px 50px;
+  border-radius: 5px;
+  background-color: #dbd9d9;
+  opacity: 0.8;
+}
+
+#diaDiemCha {
+  position: relative;
+}
+
+#diaDiem {
+  color: black;
+  background-color: #ececec;
+  font-size: 17px;
+  border: none;
+  outline: none;
+  padding: 5px 5px 5px 30px;
+  width: 100%;
+  height: 30px;
+  border-radius: 5px;
+  box-shadow: 0 0 5px #f6f6f6;
+  transition: background-color 0.3s;
+}
+
+#diaDiem:hover {
+  background-color: #d6d6d6;
+}
+
+#diaDiemCha i.bx {
+  position: absolute;
+  left: 10px;
+  top: 50%;
+  transform: translateY(-50%);
+  color: #6d6d6d;
+}
+
+#diaDiemCon {
+  position: absolute;
+  width: 100%;
+  max-height: 200px;
+  overflow-y: auto;
+  background-color: #f9f9f9;
+  box-shadow: 0 0 15px #c4c4c0;
+  border-radius: 5px;
+  z-index: 1000;
+  height: 0;
+  transition: height 0.2s, opacity 0.2s;
+  opacity: 0;
+  pointer-events: none;
+}
+
+#diaDiemCon.open {
+  height: 200px;
+  opacity: 1;
+  pointer-events: auto;
+  padding: 10px 5px;
+}
+
+#diaDiemCon button {
+  display: block;
+  width: 100%;
+  text-align: left;
+  color: #6d6d6d;
+  padding: 5px;
+  background-color: #f9f9f9;
+  font-size: 19px;
+  border: none;
+  cursor: pointer;
+  transition: color 0.2s;
+}
+
+#diaDiemCon button:hover {
+  color: #000;
+}
+
+#diaDiemCon button.selected {
+  background-color: #e0e0e0;
+}
+
+#traPhong,
+#nhanPhong,
+#khachPhong {
+  color: black;
+  background-color: #ececec;
+  font-size: 17px;
+  border: none;
+  outline: none;
+  padding: 5px;
+  width: 100%;
+  height: 30px;
+  border-radius: 5px;
+  box-shadow: 0 0 5px #f6f6f6;
+  transition: background-color 0.3s;
+}
+
+#traPhong:hover,
+#nhanPhong:hover,
+#khachPhong:hover {
+  background-color: #d6d6d6;
+}
+
+#timKiem {
+  border: none;
+  font-size: 17px;
+  height: 40px;
+  width: 100%;
+  border-radius: 5px;
+  background-color: #aaff72;
+  transition: background-color 0.3s;
+  cursor: pointer;
+}
+
+#timKiem:hover {
+  background-color: #72d30b;
+}
+
+table {
+  width: 100%;
+}
+
+td {
+  padding: 10px;
+  color: black;
+  font-size: 18px;
+}
+
+.calendar-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.lich i.bx,
+.lich1 i.bx {
+  position: absolute;
+  left: 10px;
+  top: 50%;
+  transform: translateY(-50%);
+  color: #6d6d6d;
+  z-index: 15;
+}
+
+#KhachvaPhong i.bx {
+  position: absolute;
+  left: 10px;
+  top: 50%;
+  transform: translateY(-50%);
+  color: #6d6d6d;
+  z-index: 15;
+}
+
+.calendar-header button {
+  background-color: #b0b0b0;
+  color: white;
+  border: none;
+  padding: 5px 10px;
+  cursor: pointer;
+  border-radius: 5px;
+  transition: background-color 0.3s;
+}
+
+.calendar-header button:hover {
+  background-color: black;
+}
+
+.calendar-header h3 {
+  margin: 0;
+}
+
+.day-names,
+.days {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  text-align: center;
+}
+
+.day-names div {
+  font-weight: bold;
+  padding: 10px 0;
+  color: #444;
+}
+
+.days div {
+  padding: 10px;
+  cursor: pointer;
+  border-radius: 5px;
+  transition: background-color 0.1s;
+}
+
+.days div:hover {
+  background-color: #4c4e4e;
+  color: white;
+}
+
+.days .today {
+  background-color: #737475;
+  color: white;
+}
+
+.lich,
+.lich1,
+#KhachvaPhong {
+  position: relative;
+}
+
+#lichNhanPhong,
+#lichTraPhong {
+  position: absolute;
+  height: 0;
+  overflow: hidden;
+  transition: height 0.3s;
+  z-index: 10;
+  background-color: #f9f9f9;
+  box-shadow: 0 0 20px #d8d8d8;
+}
+
+#KP {
+  position: absolute;
+  width: 400px;
+  height: 0;
+  border-radius: 5px;
+  transition: height 0.3s;
+  overflow: hidden;
+  background-color: #f9f9f9;
+  box-shadow: 0 0 20px #d8d8d8;
+  z-index: 5;
+}
+
+.disabled {
+  color: #e0e0e0;
+  background-color: #f9f9f9;
+  cursor: not-allowed;
+  pointer-events: none;
+}
+
+.btnTG {
+  border: none;
+  width: 40px;
+  height: 40px;
+  border-radius: 5px;
+  transition: background-color 0.3s;
+}
+
+.btnTG:hover {
+  background-color: #b4b4b4;
+}
+
+@media (max-width: 768px) {
+  form {
+    width: 90%;
+    padding: 20px;
+  }
+
+  #KP {
+    width: 100%;
+  }
+}
+
+
+.lichsu {
+  padding: 10px;
+  color: black;
+  text-decoration: none;
+  background-color: #ff7676;
+  border-radius: 3px;
+  transition: 0.2s;
+}
+
+.lichsu:hover {
+  background-color: #ff1919;
+}
